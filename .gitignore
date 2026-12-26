@@ -11,3 +11,7 @@ app/modelos/
 app/mcp_archivos/node_modules/
 node_modules/
 app/informes/
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
